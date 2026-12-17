@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="14" fill="#080808"/>
-<rect x="2" y="2" width="60" height="60" rx="13" fill="none" stroke="#d8b45a" stroke-width="2"/>
-<text x="32" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#f1d27a">SP</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#101114"/><path d="M13 47 26 15h8l17 32h-9l-3-7H25l-3 7zm15-14h8l-4-10z" fill="#e8c36c"/><path d="M11 53h42" stroke="#e8c36c" stroke-width="2" stroke-linecap="round"/></svg>
