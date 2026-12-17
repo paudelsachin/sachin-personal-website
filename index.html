@@ -6,11 +6,18 @@
   <meta name="theme-color" content="#08090b">
   <meta name="description" content="Sachin Paudel — personal portfolio, founder of ARTHAVAULT, aspiring developer and creative enthusiast from Nepal.">
   <meta name="author" content="Sachin Paudel">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://paudelsachin.github.io/sachin-personal-website/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://paudelsachin.github.io/sachin-personal-website/">
   <meta property="og:title" content="Sachin Paudel | Personal Portfolio">
   <meta property="og:description" content="Building useful digital experiences.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://paudelsachin.github.io/sachin-personal-website/assets/sachin-paudel.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Sachin Paudel | Personal Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
   <style>
     :root{--bg:#08090b;--panel:#101114;--gold:#e8c36c;--gold2:#f7d98a;--muted:#a8a8ad;--line:rgba(232,195,108,.24);--white:#f6f5f1}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 72% 28%,rgba(127,91,25,.16),transparent 36%),var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
@@ -25,8 +32,8 @@
     h1{font:800 clamp(48px,6vw,82px)/1.02 Arial,Helvetica,sans-serif;letter-spacing:-.055em;margin:0 0 24px;max-width:720px}h1 span{color:var(--gold2)}.intro{font-size:19px;line-height:1.8;color:#c4c2bd;max-width:600px;margin:0 0 32px}
     .actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:12px;font-weight:700;font-size:14px;transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-4px);box-shadow:0 10px 34px #e8c36c30}.primary{background:linear-gradient(135deg,#f6d987,#c99636);color:#17120a}.secondary{border:1px solid var(--gold);color:var(--gold)}
     .social-row{display:flex;gap:12px;align-items:center;margin-top:42px}.social-label{font-size:11px;letter-spacing:.25em;color:var(--gold);margin-right:8px}.social{width:42px;height:42px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;color:#e8d9ae;transition:.25s;background:#ffffff05}.social:hover{background:#e8c36c18;transform:translateY(-4px);border-color:var(--gold)}.social svg{width:19px;height:19px;fill:currentColor}
-    .hero-visual{position:relative;min-height:480px;display:grid;place-items:center}.portrait-frame{position:relative;width:min(390px,86%);height:480px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#111;box-shadow:0 12px 32px #0005}.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
-    .float-card{position:absolute;right:-6px;bottom:24px;width:180px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#101114;box-shadow:0 10px 28px #0007}.float-card img{width:52px;height:52px;object-fit:contain;display:block;margin-bottom:10px}.float-card strong{display:block;color:var(--gold);font:800 15px Arial,Helvetica,sans-serif}.float-card small{color:var(--muted)}
+    .hero-visual{position:relative;min-height:370px;display:grid;place-items:center}.portrait-frame{position:relative;width:clamp(210px,23vw,280px);aspect-ratio:1/1;height:auto;border-radius:50%;overflow:hidden;border:2px solid var(--gold);padding:6px;background:linear-gradient(145deg,#17130a,#090a0c);box-shadow:0 0 0 8px #e8c36c12,0 16px 48px #0009}.portrait-frame img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 19%;display:block}
+    .float-card{position:absolute;right:0;bottom:8px;width:168px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#101114;box-shadow:0 10px 28px #0007}.float-card img{width:52px;height:52px;object-fit:contain;display:block;margin-bottom:10px}.float-card strong{display:block;color:var(--gold);font:800 15px Arial,Helvetica,sans-serif}.float-card small{color:var(--muted)}
     .orbit,.halo,.spark{display:none}
     .section{padding:100px 0;border-top:1px solid #ffffff12}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:38px}.kicker{font-size:12px;color:var(--gold);letter-spacing:.28em;font-weight:700;text-transform:uppercase}.section h2{font:800 clamp(32px,4vw,48px)/1.1 Arial,Helvetica,sans-serif;margin:12px 0 0;letter-spacing:-.04em}.section h2 span{color:var(--gold)}.section-copy{max-width:570px;color:var(--muted);line-height:1.8}
     .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.panel{padding:32px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#151518,#0b0c0e);box-shadow:0 20px 60px #0004}.panel p{color:#bcbab4;line-height:1.85;margin-bottom:0}.stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.stat{padding:22px;border:1px solid #ffffff13;border-radius:16px;background:#ffffff04}.stat strong{display:block;color:var(--gold2);font:800 27px Arial,Helvetica,sans-serif}.stat span{font-size:12px;color:var(--muted)}
@@ -34,9 +41,26 @@
     .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.contact-note{color:var(--muted);line-height:1.8}.footer{padding:30px 0 42px;border-top:1px solid #ffffff12;color:#85858a;font-size:12px;display:flex;justify-content:space-between;gap:20px}
     .reveal{opacity:1;transform:none}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
-    @media(max-width:900px){.wrap{width:min(100% - 40px,680px)}.nav{width:calc(100% - 24px);padding:12px 14px}.navlinks{gap:14px}.navlinks a:nth-child(2),.navlinks a:nth-child(3),.navlinks a:nth-child(4){display:none}.hero{grid-template-columns:1fr;padding:55px 0 75px}.hero-visual{grid-row:1;min-height:430px}.portrait-frame{height:420px;width:330px}.float-card{right:0}.hero-copy{margin-top:10px}.project{grid-template-columns:180px 1fr}}
-    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{top:8px;border-radius:16px}.brand{font-size:14px}.brand img{width:36px;height:36px}.navlinks{display:none}.hero{padding-top:35px;gap:10px}.hero-visual{min-height:350px}.portrait-frame{width:270px;height:340px}.float-card{width:145px;padding:12px;right:-3px;bottom:15px}.float-card img{width:40px;height:40px}.float-card strong{font-size:12px}.float-card small{font-size:10px}.signature{font-size:46px}h1{font-size:48px}.intro{font-size:16px}.social-row{flex-wrap:wrap}.social-label{width:100%}.section{padding:70px 0}.section-head{display:block}.about-grid,.contact-grid{grid-template-columns:1fr}.project{grid-template-columns:1fr}.project-logo{min-height:180px}.footer{display:block;line-height:2}}
+    @media(max-width:900px){.wrap{width:min(100% - 40px,680px)}.nav{width:calc(100% - 24px);padding:12px 14px}.navlinks{gap:14px}.navlinks a:nth-child(2),.navlinks a:nth-child(3),.navlinks a:nth-child(4){display:none}.hero{grid-template-columns:1fr;padding:55px 0 75px}.hero-visual{grid-row:1;min-height:330px}.portrait-frame{width:250px;height:auto;aspect-ratio:1/1}.float-card{right:0}.hero-copy{margin-top:10px}.project{grid-template-columns:180px 1fr}}
+    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{top:8px;border-radius:16px}.brand{font-size:14px}.brand img{width:36px;height:36px}.navlinks{display:none}.hero{padding-top:35px;gap:10px}.hero-visual{min-height:270px}.portrait-frame{width:210px;height:auto;aspect-ratio:1/1}.float-card{width:132px;padding:10px;right:-2px;bottom:4px}.float-card img{width:40px;height:40px}.float-card strong{font-size:12px}.float-card small{font-size:10px}.signature{font-size:46px}h1{font-size:48px}.intro{font-size:16px}.social-row{flex-wrap:wrap}.social-label{width:100%}.section{padding:70px 0}.section-head{display:block}.about-grid,.contact-grid{grid-template-columns:1fr}.project{grid-template-columns:1fr}.project-logo{min-height:180px}.footer{display:block;line-height:2}}
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sachin Paudel",
+    "url": "https://paudelsachin.github.io/sachin-personal-website/",
+    "image": "https://paudelsachin.github.io/sachin-personal-website/assets/sachin-paudel.webp",
+    "email": "paudelsachin488@gmail.com",
+    "sameAs": [
+      "https://www.facebook.com/share/1HXp2q9tNp/",
+      "https://www.instagram.com/sachinpaudelofficial?jplx=NTNqbWtyd3h5Zjhp",
+      "https://www.tiktok.com/@sachinpaudelofficial?_r=1&_t=ZS-9CIOtZQgQG9",
+      "https://wa.me/paudelsachin488?s=t",
+      "https://x.com/sachin_paudel1"
+    ]
+  }
+  </script>
 </head>
 <body>
   <nav class="nav">
@@ -51,7 +75,7 @@
         <div class="signature">Sachin Paudel</div>
         <div class="eyebrow">Personal Portfolio · Nepal</div>
         <h1>Hello, I'm <span>Sachin Paudel.</span></h1>
-        <p class="intro">Founder of <b style="color:var(--gold)">ARTHAVAULT</b>, an aspiring developer, and a creative enthusiast interested in building useful digital experiences.</p>
+        <p class="intro">I’m a BBS First Year student from Nepal, interested in technology, finance, digital creativity, and design. I’m also building <b style="color:var(--gold)">ARTHAVAULT</b>, a personal finance app.</p>
         <div class="actions"><a class="btn primary" href="#projects">Explore My Work <span>↗</span></a><a class="btn secondary" href="#contact">Get in Touch</a></div>
         <div class="social-row">
           <span class="social-label">FOLLOW ME</span>
@@ -63,14 +87,14 @@
         </div>
       </div>
       <div class="hero-visual">
-        <div class="portrait-frame"><img src="assets/sachin-paudel.jpg" alt="Portrait of Sachin Paudel"></div>
-        <div class="float-card"><img src="assets/arthavault-logo.png" alt="ARTHAVAULT logo"><strong>ARTHAVAULT</strong><small>Manage. Grow. Prosper.</small></div>
+        <div class="portrait-frame"><img src="assets/sachin-paudel.webp" alt="Portrait of Sachin Paudel"></div>
+        <div class="float-card"><img src="assets/arthavault-logo.webp" alt="ARTHAVAULT logo"><strong>ARTHAVAULT</strong><small>Manage. Grow. Prosper.</small></div>
       </div>
     </section>
 
     <section class="section" id="about"><div class="wrap reveal">
       <div class="section-head"><div><div class="kicker">01 / About</div><h2>A little about <span>me.</span></h2></div><p class="section-copy">Curious by nature, driven by ideas, and focused on learning how technology can solve everyday problems.</p></div>
-      <div class="about-grid"><div class="panel"><h3>My journey</h3><p>I'm Sachin Paudel, a student and aspiring developer from Nepal. I enjoy exploring technology, digital creativity, design, and practical ideas. My current focus is learning, building projects, and turning useful ideas into real digital experiences.</p></div>
+      <div class="about-grid"><div class="panel"><h3>My journey</h3><p>I’m Sachin Paudel, a BBS First Year student from Nepal. I enjoy exploring technology, finance, digital creativity, and design. My current focus is learning, developing practical skills, and building useful digital experiences through projects such as ARTHAVAULT.</p></div>
       <div class="stat-grid"><div class="stat"><strong>BBS</strong><span>First Year · Current studies</span></div><div class="stat"><strong>01</strong><span>Founder project · ARTHAVAULT</span></div><div class="stat"><strong>NEPAL</strong><span>Based in Nepal</span></div><div class="stat"><strong>Creative</strong><span>Design & digital media</span></div><div class="stat"><strong>Always</strong><span>Learning and building</span></div></div></div>
     </div></section>
 
@@ -81,7 +105,7 @@
 
     <section class="section" id="projects"><div class="wrap reveal">
       <div class="section-head"><div><div class="kicker">03 / Featured project</div><h2>Building with <span>purpose.</span></h2></div><p class="section-copy">A personal project focused on making everyday money management easier.</p></div>
-      <div class="panel project"><div class="project-logo"><img src="assets/arthavault-logo.png" alt="Original ARTHAVAULT app logo"></div><div><h3>ARTHAVAULT</h3><p>A personal finance application designed to help people manage income, expenses, budgets, and investments in one place. Its guiding idea is simple: manage, grow, and prosper.</p><a class="btn secondary" href="https://arthavault.github.io/" target="_blank" rel="noopener">Visit ARTHAVAULT ↗</a></div></div>
+      <div class="panel project"><div class="project-logo"><img src="assets/arthavault-logo.webp" alt="Original ARTHAVAULT app logo"></div><div><h3>ARTHAVAULT</h3><p>A personal finance application designed to help people manage income, expenses, budgets, and investments in one place. Its guiding idea is simple: manage, grow, and prosper.</p><a class="btn secondary" href="https://arthavault.github.io/" target="_blank" rel="noopener">Visit ARTHAVAULT ↗</a></div></div>
     </div></section>
 
     <section class="section" id="contact"><div class="wrap reveal">
