@@ -42,3 +42,7 @@ The custom domain is intentionally not configured in this package while approval
 ## Contact
 
 Email: paudelsachin488@gmail.com
+
+
+## Language and responsive layout
+The site includes an English/Nepali language switch and responsive desktop, tablet, and mobile layouts. The Nepali interface uses Noto Sans Devanagari.
