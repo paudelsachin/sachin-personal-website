@@ -4,8 +4,8 @@
   "description": "Personal portfolio of Sachin Paudel from Nepal.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#08090b",
-  "theme_color": "#08090b",
+  "background_color": "#eaf8fc",
+  "theme_color": "#eaf8fc",
   "icons": [
     {
       "src": "assets/sp-monogram.webp",
