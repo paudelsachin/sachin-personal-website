@@ -41,7 +41,7 @@ The custom domain is intentionally not configured in this package while approval
 
 ## Contact
 
-Email: paudelsachin488@gmail.com
+Email: sachin@sachin.info.np
 
 
 ## Language and responsive layout
